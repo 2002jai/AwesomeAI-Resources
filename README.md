@@ -52,6 +52,7 @@ A comprehensive collection of RL libraries, tutorials, and environments to explo
 
 **AI Projects Showcase:**
 A space for showcasing real-world AI projects implemented by the community. Contributors can submit their projects, along with descriptions and links to GitHub repositories or live demos.
+- [LobbyClip](https://www.lobbyclip.com/) — A live web project that turns two photos into short Hotel Lobby-style duo videos; paid generation with a limited trial, plus free photo-layout previews and PNG downloads.
 
 **AI Research Papers:**
 Curate a list of influential and groundbreaking AI research papers from various conferences and journals. Include links to the original papers and, if possible, links to code implementations.
